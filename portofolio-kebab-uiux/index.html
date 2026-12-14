@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio UI/UX — Aplikasi Pemesanan Kebab Dine-In QR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo-kebab.png" alt="Logo Kebab Order" class="brand-logo" />
+        <span>Kebab Order</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#empathize">Empathize</a>
+        <a href="#define">Define</a>
+        <a href="#ideate">Ideate</a>
+        <a href="#prototype">Prototype</a>
+        <a href="#test">Test</a>
+      </nav>
+      <a href="https://www.figma.com/design/XqZ9agaA30vCaiuaLHEXfY/Draft-UI-UX?node-id=0-1&p=f&t=04FJiofdCmV65J0s-0" target="_blank" rel="noopener" class="btn btn-dark btn-sm">
+        Buka Prototype
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION (GAYA SUNBURST) -->
+ <!-- HERO SECTION (GAYA SUNBURST) -->
+  <section id="top" class="hero-sunburst">
+    <div class="container hero-content">
+      <div class="hero-logo-wrap">
+        <img src="assets/logo-kebab.png" alt="Logo Kebab Order" class="hero-logo" />
+      </div>
+
+      <h1 class="hero-title">CEPAT, SIMPEL,<br />LANGSUNG PESAN.</h1>
+      <p class="hero-subtitle">
+        Aplikasi pemesanan kebab <strong>dine-in berbasis QR</strong> yang menghilangkan antrean kasir—mulai dari pindai kode meja, pilih 10 varian kebab & 5 minuman, hingga pantau pesanan langsung dari ponsel.
+      </p>
+
+      <div class="hero-actions">
+        <a href="https://www.figma.com/design/XqZ9agaA30vCaiuaLHEXfY/Draft-UI-UX?node-id=0-1&p=f&t=04FJiofdCmV65J0s-0" target="_blank" rel="noopener" class="btn btn-dark">
+          Coba Prototype Figma ↗
+        </a>
+        <a href="#ideate" class="btn btn-light">
+          Lihat User Flow & UI Kit
+        </a>
+      </div>
+
+      <!-- META INFO PILLS -->
+      <div class="meta-strip">
+        <div class="meta-item">
+          <small>Peran</small>
+          <strong>UI/UX Designer</strong>
+        </div>
+        <div class="meta-item">
+          <small>Metode</small>
+          <strong>Design Thinking</strong>
+        </div>
+        <div class="meta-item">
+          <small>Tools</small>
+          <strong>Figma (Flow, UI Kit, Prototype)</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- WAVY DIVIDER -->
+    <div class="wave-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+        <path d="M0,35 C60,70 120,0 180,35 C240,70 300,0 360,35 C420,70 480,0 540,35 C600,70 660,0 720,35 C780,70 840,0 900,35 C960,70 1020,0 1080,35 C1140,70 1200,0 1260,35 C1320,70 1380,0 1440,35 L1440,70 L0,70 Z" fill="#ffffff"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 01. EMPATHIZE -->
+  <section id="empathize" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="step-badge badge-orange">01. EMPATHIZE</span>
+        <h2>Memahami Kendala Pengunjung Dine-In</h2>
+        <p>Mengamati kebiasaan pelanggan saat makan di tempat pada jam ramai untuk menemukan hambatan utama dalam proses pemesanan.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="feature-card">
+          <div class="scallop-icon bg-orange">⏱️</div>
+          <h3>Menunggu Buku Menu</h3>
+          <p>Saat kedai ramai, pengunjung harus menunggu pelayan menghampiri meja atau berdiri mengantre hanya untuk memesan menu tambahan.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="scallop-icon bg-blue">📷</div>
+          <h3>Kendala Pemindaian QR</h3>
+          <p>Kamera ponsel tidak selalu langsung berhasil membaca kode QR meja akibat pencahayaan redup atau posisi stiker yang terlipat.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="scallop-icon bg-purple">🧭</div>
+          <h3>Sulit Mencari Varian</h3>
+          <p>Daftar menu yang panjang tanpa filter membuat pelanggan butuh waktu lama membandingkan varian kebab dan pilihan minuman.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02. DEFINE -->
+  <section id="define" class="section section-soft">
+    <div class="container">
+      <div class="section-header">
+        <span class="step-badge badge-blue">02. DEFINE</span>
+        <h2>Merumuskan Masalah & Kebutuhan Utama</h2>
+        <p>Dari hasil pemahaman pengguna, ditetapkan tiga fokus utama agar alur pemesanan terasa jelas dan bebas buntu.</p>
+      </div>
+
+      <div class="bento-grid">
+        <div class="bento-card bento-orange">
+          <span class="bento-tag">KEBUTUHAN 01 • AKSES MEJA GANDA</span>
+          <h3>Scan QR Instan + Input Kode Manual</h3>
+          <p>Pengguna membutuhkan pemindaian QR yang cepat sebagai jalur utama, namun wajib memiliki tombol cadangan untuk memasukkan kode meja secara manual jika pemindaian gagal.</p>
+        </div>
+
+        <div class="bento-card bento-blue">
+          <span class="bento-tag">KEBUTUHAN 02 • FEEDBACK</span>
+          <h3>Modal Notifikasi Jelas</h3>
+          <p>Menampilkan modal pop-up berhasil atau gagal setelah pemindaian agar pengguna yakin meja telah terhubung.</p>
+        </div>
+
+        <div class="bento-card bento-purple">
+          <span class="bento-tag">KEBUTUHAN 03 • KATALOG</span>
+          <h3>Pencarian & Filter Cepat</h3>
+          <p>Memudahkan pencarian 10 menu kebab dan 5 minuman berdasarkan kategori maupun harga terendah.</p>
+        </div>
+
+        <div class="bento-card bento-orange">
+          <span class="bento-tag">KEBUTUHAN 04 • AKSESIBILITAS</span>
+          <h3>Pengaturan Ukuran Font & Preferensi</h3>
+          <p>Menyediakan pengaturan di halaman Pengaturan untuk mengatur besar-kecilnya ukuran font (termasuk pratinjau tampilan, tombol reset ulang, dan simpan perubahan) serta pilihan bahasa agar nyaman dibaca siapa saja.</p>
+        </div>
+      </div>
+  </section>
+
+  <!-- 03. IDEATE (USER FLOW & UI KIT) -->
+  <section id="ideate" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="step-badge badge-purple">03. IDEATE</span>
+        <h2>Arsitektur Alur & Sistem Komponen</h2>
+        <p>Menyusun alur perjalanan pengguna secara menyeluruh beserta komponen UI Kit agar tampilan konsisten di setiap layar.</p>
+      </div>
+
+      <!-- ALUR PENGGUNAAN APLIKASI -->
+      <div class="flow-steps-wrapper">
+        <h3 class="flow-heading">Alur Penggunaan Aplikasi</h3>
+        <div class="flow-steps-grid">
+          <div class="flow-step-card">
+            <span class="step-num">01</span>
+            <h4>Akses Meja (QR / Manual)</h4>
+            <p>Pengunjung memindai kode QR di meja atau memasukkan kode meja secara manual jika pemindaian terkendala.</p>
+          </div>
+
+          <div class="flow-step-card">
+            <span class="step-num">02</span>
+            <h4>Konfirmasi & Status Modal</h4>
+            <p>Sistem menampilkan modal status berhasil terhubung ke meja, atau opsi coba lagi / input manual bila gagal.</p>
+          </div>
+
+          <div class="flow-step-card">
+            <span class="step-num">03</span>
+            <h4>Cari, Filter & Pilih Menu</h4>
+            <p>Menjelajahi katalog menu, menggunakan kolom pencarian atau filter kategori, lalu menekan tombol <code>+ Tambah</code>.</p>
+          </div>
+
+          <div class="flow-step-card">
+            <span class="step-num">04</span>
+            <h4>Pantau & Atur Pengaturan</h4>
+            <p>Berpindah lewat navigasi bawah ke Pesanan untuk memantau pesanan, atau ke Pengaturan untuk menyesuaikan ukuran font dan bahasa.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="figma-showcase-grid">
+        <!-- KARTU 1: USER FLOW -->
+        <div class="figma-card">
+          <div class="figma-card-top bg-blue-grad">
+            <span class="figma-pill">FIGMA FILE 01</span>
+            <h3>User Flow Aplikasi</h3>
+            <p>Alur lengkap mulai dari Scan QR Meja, Modal Konfirmasi/Gagal, Input Kode Manual, hingga eksplorasi katalog dan keranjang pesanan.</p>
+            <div class="figma-btn-group">
+              <a href="https://www.figma.com/design/Rzxp2ifFpAA6rrCwO0VvZs/Untitled?node-id=0-1&p=f&t=2Wpk4W34NF3FHYth-0" target="_blank" rel="noopener" class="btn btn-light btn-sm">
+                Buka di Figma ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="figma-inline-embed">
+            <iframe
+              src="https://embed.figma.com/design/Rzxp2ifFpAA6rrCwO0VvZs/Untitled?node-id=0-1&embed-host=share"
+              allowfullscreen
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- KARTU 2: UI KIT -->
+        <div class="figma-card">
+          <div class="figma-card-top bg-purple-grad">
+            <span class="figma-pill">FIGMA FILE 02</span>
+            <h3>UI Kit & Design System</h3>
+            <p>Kumpulan komponen standar yang digunakan ulang di seluruh halaman untuk menjaga konsistensi visual dan kecepatan iterasi.</p>
+            <div class="figma-btn-group">
+              <a href="https://www.figma.com/design/XqZ9agaA30vCaiuaLHEXfY/Draft-UI-UX?node-id=72-230&p=f&t=04FJiofdCmV65J0s-0" target="_blank" rel="noopener" class="btn btn-light btn-sm">
+                Buka di Figma ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="figma-inline-embed">
+            <iframe
+              src="https://embed.figma.com/design/XqZ9agaA30vCaiuaLHEXfY/Draft-UI-UX?node-id=72-230&embed-host=share"
+              allowfullscreen
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+  <!-- 04. PROTOTYPE -->
+  <section id="prototype" class="section section-soft">
+    <div class="container">
+      <div class="section-header">
+        <span class="step-badge badge-orange">04. PROTOTYPE</span>
+        <h2>Simulasi Interaktif High-Fidelity</h2>
+        <p>Seluruh layar telah dihubungkan di Figma sehingga alur pemesanan dapat langsung diuji secara interaktif.</p>
+      </div>
+
+      <div class="proto-banner">
+        <div class="proto-inline-box">
+        <iframe
+          src="https://embed.figma.com/proto/XqZ9agaA30vCaiuaLHEXfY/Draft-UI-UX?node-id=0-1&embed-host=share"
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+        <div class="proto-info">
+          <span class="figma-pill">FIGMA FILE 03 • INTERACTIVE PROTOTYPE</span>
+          <h3>Coba Langsung Alur Pemesanan Kebab</h3>
+          <p>
+            Mencakup simulasi pemindaian QR, penanganan kondisi gagal, pengisian kode meja manual, filter <strong>10 varian kebab & 5 minuman</strong>, serta gulir daftar menu dengan <strong>bottom navigation bar tetap (fixed)</strong>.
+          </p>
+          <div class="figma-btn-group">
+            <a href="https://www.figma.com/design/XqZ9agaA30vCaiuaLHEXfY/Draft-UI-UX?node-id=0-1&p=f&t=04FJiofdCmV65J0s-0" target="_blank" rel="noopener" class="btn btn-dark">
+              Buka File Prototype Figma ↗
+            </a>
+            <button type="button" class="btn btn-light open-embed" data-title="Prototype Interaktif — Kebab Dine-In QR" data-url="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fdesign%2FXqZ9agaA30vCaiuaLHEXfY%2FDraft-UI-UX%3Fnode-id%3D0-1">
+              Lihat Embed di Halaman Ini
+            </button>
+          </div>
+        </div>
+
+        <div class="proto-highlights">
+          <div class="highlight-box">
+            <strong>10 Menu Kebab</strong>
+            <span>Beef Original, Mozzarella, Jumbo Special, Double Beef, Mini, dll.</span>
+          </div>
+          <div class="highlight-box">
+            <strong>5 Menu Minuman</strong>
+            <span>Teh, Jeruk, Coklat (Es/Panas), dan Air Mineral.</span>
+          </div>
+          <div class="highlight-box">
+            <strong>Fixed Bottom Nav</strong>
+            <span>Menu Beranda, Pesanan, dan Pengaturan tetap diam saat scroll.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05. TEST -->
+  <section id="test" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="step-badge badge-blue">05. TEST</span>
+        <h2>Evaluasi Alur & Penyempurnaan Desain</h2>
+        <p>Pengujian berbasis skenario tugas dilakukan untuk memastikan tidak ada jalan buntu maupun gangguan navigasi.</p>
+      </div>
+
+      <div class="task-box">
+        <strong>Contoh Skenario Tugas (Task Scenario):</strong>
+        <p>"Anda sedang makan di tempat dan ingin memesan kebab serta minuman tanpa mengantre. Coba pindai QR meja atau gunakan input kode manual, cari menu yang diinginkan, lalu gulir daftar menu ke bawah sambil tetap mengakses navigasi utama."</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="feature-card">
+          <div class="scallop-icon bg-orange">✅</div>
+          <h3>Anti Jalan Buntu</h3>
+          <p>Skenario gagal pindai QR langsung memberikan pilihan <em>Coba Lagi</em> dan <em>Input Kode Manual</em> sehingga pengguna tetap bisa lanjut memesan.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="scallop-icon bg-blue">🔤</div>
+          <h3>Fitur Pengaturan Ukuran Font</h3>
+          <p>Pengguna dapat mengatur besar-kecilnya ukuran font melalui menu Pengaturan lengkap dengan pratinjau tampilan, tombol reset ulang, dan simpan perubahan serta pilihan bahasa.</p>
+        </article>
+        
+        <article class="feature-card">
+          <div class="scallop-icon bg-purple">🎯</div>
+          <h3>Hierarki Tombol Jelas</h3>
+          <p>Kontras warna merah pada tombol <code>+ Tambah</code> dan filter aktif memudahkan pengguna mengenali aksi utama dalam sekali lihat.</p>
+        </article>
+      </div>
+
+      
+
+ <!-- FOOTER PROFIL -->
+  <!-- FOOTER PROFIL -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <!-- KOLOM 1: PROFIL -->
+      <div class="footer-profile">
+        <span class="footer-label">KREATOR STUDI KASUS</span>
+        <h3>Sekar Purwita</h3>
+        <p class="footer-meta">NIM 254311008 • TRPL 3A</p>
+        <p class="footer-desc">
+          Studi kasus UI/UX aplikasi pemesanan kebab <em>dine-in</em> berbasis QR dengan pendekatan Design Thinking.
+        </p>
+      </div>
+
+      <!-- KOLOM 2: IKON SOSIAL -->
+      <div class="footer-links-col">
+        <span class="footer-label">TAUTAN &amp; KONTAK</span>
+        <div class="footer-icon-group">
+          <a href="https://instagram.com/skar_poer"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="footer-icon-btn"
+             aria-label="Instagram @skar_poer"
+             title="Instagram (@skar_poer)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+
+          <a href="https://github.com/sekarpurwita35015-lab"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="footer-icon-btn"
+             aria-label="GitHub sekarpurwita35015-lab"
+             title="GitHub (sekarpurwita35015-lab)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- KOLOM 3: BRAND WORDMARK -->
+      <div class="footer-brand-right">
+        <div class="footer-wordmark">KEBAB ORDER</div>
+        <p class="footer-copy">© 2026 Sekar Purwita</p>
+      </div>
+    </div>
+  </footer>
+          <!-- IKON INSTAGRAM -->
+          <a href="https://instagram.com/skar_poer"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="footer-icon-btn"
+             aria-label="Instagram @skar_poer"
+             title="Instagram (@skar_poer)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+
+          <!-- IKON GITHUB -->
+          <a href="https://github.com/sekarpurwita35015-lab"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="footer-icon-btn"
+             aria-label="GitHub sekarpurwita35015-lab"
+             title="GitHub (sekarpurwita35015-lab)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+  </footer>
+
+  <!-- MODAL EMBED PREVIEW FIGMA -->
+  <div class="modal-backdrop" id="figmaModal" aria-hidden="true">
+    <div class="modal-box">
+      <div class="modal-header">
+        <strong id="modalTitle">Pratinjau Figma</strong>
+        <button type="button" class="modal-close" id="closeModal" aria-label="Tutup">✕</button>
+      </div>
+      <div class="modal-body">
+        <iframe id="figmaFrame" src="" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
